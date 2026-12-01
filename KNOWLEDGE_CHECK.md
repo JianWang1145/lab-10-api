@@ -14,4 +14,6 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
+book-analyzer-dev. The function in lab 7 handles s3 uploads, while this function handles API requests.
+
 ...
